@@ -1,33 +1,56 @@
 ![Lethe](banner.png)
 
-# Lethe
+# SOULBOTS
 
-**One identity — how you think, decide and work — that you own, and every AI reads with your permission.**
+**SOULBOTS is the company. [Lethe](https://lethe-ai.vercel.app) is the product.**
+
+Every AI you use is quietly building its own half-right picture of you — and
+none of them belong to you. Lethe is the one place your identity actually
+lives: how you think, decide, and work, turned into structured, evidence-backed
+understanding that you own — and that every AI reads from, with your
+permission.
+
+**One identity. Every AI.**
 
 [**Try it — no account →**](https://lethe-ai.vercel.app/try) &nbsp;·&nbsp; [Live product](https://lethe-ai.vercel.app)
 
----
+## The long arc — software today, hardware ahead
 
-### The problem
+![Software to hardware — a companion you can carry](viz-arc.png)
 
-Every AI you use builds its own half-right copy of you — and none of it is yours to take anywhere. ChatGPT knows how you write, Claude knows one project, Cursor knows your codebase, Gemini knows last week. **None of them know the same you.**
+Identity is step one. The destination is a companion that grows with you across
+your apps and devices — software first, hardware only after the software earns
+it. A companion is only yours if the identity underneath it is.
 
-### What Lethe is
+## Read this repo
 
-A user-owned identity layer above individual AI models. Instead of every AI learning you independently, Lethe derives a structured, evidence-backed understanding of your projects, goals, preferences, decisions and patterns — and any AI you connect reads it, per-app and revocably, with every read shown in a log you control.
+| Doc | What it answers |
+|---|---|
+| [VISION.md](VISION.md) | Why a company founded on AI companionship built an identity layer first |
+| [ROADMAP.md](ROADMAP.md) | The four layers, what's built vs. next, and why the order can't invert |
+| [BUSINESS.md](BUSINESS.md) | How Lethe makes money — B2B2C, free-for-the-user, why the margins work |
+| [COMPANY.md](COMPANY.md) | The SOULBOTS founding concept — companions, evolution stages, the long arc |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | How Lethe actually works: local-first, append-only, privacy by construction |
 
-- **Portable** — one identity, read across Claude, Cursor, ChatGPT, or any MCP client.
-- **Owned** — full export, deletion, consent-scoped sharing, provider independence.
-- **Evidence-backed** — every claim carries the quote it came from and a confidence score; a guess arrives as a guess.
+## The product, in one paragraph
 
-### Where it's going
+Import a ChatGPT/Claude/DeepSeek export, or just talk. Lethe turns it into a
+living workspace — projects, goals, decisions, timelines, and patterns in how
+you actually think — every claim carrying the quote it came from. Raw
+conversations are never stored on the server; only derived, pseudonymized
+memory is kept, exportable and deletable at any time. Connect it to Claude,
+Cursor, or any MCP client and they stop starting from zero.
 
-Identity is step one. The long arc: a companion that grows with you across your apps and devices — from **software today toward hardware**. A companion is only yours if the identity underneath it is. That layer is what we're building first.
+**Free beta, no card:** [lethe-ai.vercel.app](https://lethe-ai.vercel.app)
 
-### Status
+## About this repository
 
-Live beta, free on purpose. Built end-to-end, solo — empty repo on 12 June 2026, launched 22 July.
+This is the public documentation home for SOULBOTS. The product's source code
+and its full architecture-decision record (50+ ADRs) live in a private
+repository — the docs here summarize them honestly, and never claim more than
+the code does.
 
----
+Built solo by [Namana Manohar](https://www.linkedin.com/in/namana-manohar-4626b4351)
+— extraction engine, web app, privacy architecture, payments — using Claude Code.
 
-**Namana M R** — founder · [lethe-ai.vercel.app](https://lethe-ai.vercel.app)
+Contact: namana.manoharmr@gmail.com
